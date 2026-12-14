@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barokah Pet Shop — Hewan Peliharaan Halal & Terawat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: '#0f3d3e',
+            sageSoft: '#e2ece9',
+            warmCream: '#fdf8f0',
+            amberGold: '#d97706',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(16px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            floatSlow: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-6px)' },
+            }
+          },
+          animation: {
+            fadeUp: 'fadeUp 0.5s ease-out forwards',
+            floatSlow: 'floatSlow 3.5s ease-in-out infinite',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-br from-warmCream via-sageSoft to-amber-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="bg-emeraldDeep/95 backdrop-blur-md text-white sticky top-0 z-40 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <span class="text-2xl animate-floatSlow">🐾</span>
+        <div>
+          <h1 class="text-xl font-bold tracking-tight text-amber-300 group-hover:text-amber-200 transition">Barokah Pet Shop</h1>
+          <p class="text-xs text-emerald-200">Amanah • Halal • Terawat</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#kategori" class="hover:text-amber-300 transition">Kategori</a>
+        <a href="#katalog" class="hover:text-amber-300 transition">Katalog</a>
+        <a href="#kontak" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-semibold px-4 py-2 rounded-full transition shadow">
+          Hubungi WA
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-2 gap-8 items-center">
+    <div class="animate-fadeUp">
+      <span class="inline-block bg-emerald-800/10 text-emeraldDeep border border-emerald-800/20 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+        🌿 Khusus Hewan yang Diperbolehkan dalam Islam
+      </span>
+      <h2 class="text-3xl md:text-5xl font-extrabold text-emeraldDeep leading-tight mb-4">
+        Temukan Sahabat Peliharaan yang <span class="text-amberGold">Sehat & Penuh Berkah</span>
+      </h2>
+      <p class="text-slate-600 mb-6 leading-relaxed">
+        Menyediakan kucing ras, burung kicau, ikan hias, kelinci, serta pakan dan perlengkapan berkualitas. Semua hewan dirawat dengan bersih, sehat, dan siap dipelihara di rumah.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#katalog" class="bg-emeraldDeep hover:bg-emerald-900 text-white font-semibold px-6 py-3 rounded-xl shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5">
+          Lihat Katalog
+        </a>
+        <a href="https://wa.me/6281234567890?text=Assalamu'alaikum%20Barokah%20Pet%20Shop,%20saya%20ingin%20tanya%20tentang%20hewan%20peliharaan." target="_blank" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-semibold px-6 py-3 rounded-xl shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5">
+          Chat WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-4 animate-fadeUp">
+      <div class="bg-white/80 backdrop-blur p-5 rounded-2xl shadow-md border border-emerald-100 hover:scale-105 transition duration-300">
+        <div class="text-4xl mb-2">🐈</div>
+        <h3 class="font-bold text-emeraldDeep">Kucing</h3>
+        <p class="text-xs text-slate-500">Persia, Anggora, British Shorthair</p>
+      </div>
+      <div class="bg-white/80 backdrop-blur p-5 rounded-2xl shadow-md border border-emerald-100 hover:scale-105 transition duration-300 mt-4">
+        <div class="text-4xl mb-2">🦜</div>
+        <h3 class="font-bold text-emeraldDeep">Burung</h3>
+        <p class="text-xs text-slate-500">Lovebird, Kenari, Parkit</p>
+      </div>
+      <div class="bg-white/80 backdrop-blur p-5 rounded-2xl shadow-md border border-emerald-100 hover:scale-105 transition duration-300">
+        <div class="text-4xl mb-2">🐠</div>
+        <h3 class="font-bold text-emeraldDeep">Ikan Hias</h3>
+        <p class="text-xs text-slate-500">Cupang, Koi, Mas Koki</p>
+      </div>
+      <div class="bg-white/80 backdrop-blur p-5 rounded-2xl shadow-md border border-emerald-100 hover:scale-105 transition duration-300 mt-4">
+        <div class="text-4xl mb-2">🐇</div>
+        <h3 class="font-bold text-emeraldDeep">Kelinci</h3>
+        <p class="text-xs text-slate-500">Holland Lop, Fuzzy Lop</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter Kategori -->
+  <section id="kategori" class="max-w-6xl mx-auto px-4 pt-6 pb-4 w-full">
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+      <div>
+        <h3 class="text-2xl font-bold text-emeraldDeep">Katalog Produk & Hewan</h3>
+        <p class="text-sm text-slate-600">Pilih kategori untuk menyaring produk</p>
+      </div>
+      <div id="category-filters" class="flex flex-wrap gap-2">
+        <button data-category="all" class="filter-btn bg-emeraldDeep text-white px-4 py-2 rounded-full text-sm font-medium transition shadow-sm">Semua</button>
+        <button data-category="kucing" class="filter-btn bg-white/80 hover:bg-emerald-100 text-emeraldDeep px-4 py-2 rounded-full text-sm font-medium transition shadow-sm">🐈 Kucing</button>
+        <button data-category="burung" class="filter-btn bg-white/80 hover:bg-emerald-100 text-emeraldDeep px-4 py-2 rounded-full text-sm font-medium transition shadow-sm">🦜 Burung</button>
+        <button data-category="ikan" class="filter-btn bg-white/80 hover:bg-emerald-100 text-emeraldDeep px-4 py-2 rounded-full text-sm font-medium transition shadow-sm">🐠 Ikan Hias</button>
+        <button data-category="kelinci" class="filter-btn bg-white/80 hover:bg-emerald-100 text-emeraldDeep px-4 py-2 rounded-full text-sm font-medium transition shadow-sm">🐇 Kelinci</button>
+        <button data-category="aksesoris" class="filter-btn bg-white/80 hover:bg-emerald-100 text-emeraldDeep px-4 py-2 rounded-full text-sm font-medium transition shadow-sm">🥣 Pakan & Aksesoris</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog Grid -->
+  <main id="katalog" class="max-w-6xl mx-auto px-4 pb-16 w-full flex-grow">
+    <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Diisi oleh js/app.js -->
+    </div>
+  </main>
+
+  <!-- Footer / Kontak -->
+  <footer id="kontak" class="bg-emeraldDeep text-emerald-100 py-10 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h4 class="text-lg font-bold text-amber-300">Barokah Pet Shop</h4>
+        <p class="text-sm text-emerald-200 mt-1">Melayani dengan amanah, hewan sehat & halal dipelihara.</p>
+      </div>
+      <a href="https://wa.me/6281234567890?text=Assalamu'alaikum%20Barokah%20Pet%20Shop,%20saya%20ingin%20konsultasi%20pembelian." target="_blank" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-6 py-3 rounded-xl transition shadow-lg">
+        💬 Pesan via WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Produk -->
+  <div id="product-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+    <div class="bg-warmCream rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-emerald-200 animate-fadeUp">
+      <div class="relative">
+        <img id="modal-img" src="" alt="" class="w-full h-60 object-cover" />
+        <button id="close-modal" class="absolute top-3 right-3 bg-slate-900/70 hover:bg-slate-900 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold transition">✕</button>
+      </div>
+      <div class="p-6">
+        <span id="modal-category" class="inline-block bg-emerald-100 text-emeraldDeep text-xs font-semibold px-3 py-1 rounded-full mb-2 uppercase"></span>
+        <h3 id="modal-title" class="text-2xl font-bold text-emeraldDeep mb-1"></h3>
+        <p id="modal-price" class="text-xl font-extrabold text-amberGold mb-3"></p>
+        <p id="modal-desc" class="text-slate-600 text-sm leading-relaxed mb-6"></p>
+        <a id="modal-wa" href="#" target="_blank" class="block w-full text-center bg-emeraldDeep hover:bg-emerald-900 text-white font-bold py-3 rounded-xl transition shadow-md">
+          Pesan Sekarang via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
